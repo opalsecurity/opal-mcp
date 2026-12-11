@@ -1,5 +1,18 @@
 # opal-mcp
 
+> [!WARNING]
+> **This package is deprecated and is no longer maintained.**
+>
+> Please use Opal's hosted MCP servers instead. They support OAuth sign-in (or API tokens) and need nothing installed locally:
+>
+> | Server | Endpoint | Purpose |
+> |---|---|---|
+> | End User MCP | `https://app.opal.dev/mcp/end-user` | Self-service access requests |
+> | Admin Provisioning MCP | `https://app.opal.dev/mcp/admin-user-provisioning` | Manage user access |
+> | Admin Auditing MCP | `https://app.opal.dev/mcp/admin-auditing` | Investigate access and audit changes |
+>
+> See the [Opal MCP documentation](https://docs.opal.dev/docs/mcp/overview) for setup instructions.
+
 Developer-friendly & type-safe Typescript SDK specifically catered to leverage *opal-mcp* API.
 
 <div align="left">
